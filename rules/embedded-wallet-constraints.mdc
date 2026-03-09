@@ -20,7 +20,7 @@ alwaysApply: true
 
 ## Social Login Requirements
 
-- Social login (Google, Apple) requires a valid `appId` from [Phantom Portal](https://portal.phantom.com). Without an `appId`, social login options will not appear.
+- Social login (Google, Apple) requires a valid `appId` from [Phantom Portal](https://phantom.com/portal). Without an `appId`, social login options will not appear.
 
 ## React Native Polyfill
 

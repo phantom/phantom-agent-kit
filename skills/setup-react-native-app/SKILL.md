@@ -121,5 +121,5 @@ function WalletScreen() {
 - `react-native-get-random-values` **MUST** be the very first import in your entry file.
 - Always use `signAndSendTransaction` — `signTransaction` is NOT supported for embedded wallets.
 - The `scheme` in `PhantomProvider` config must match the `scheme` in `app.json`.
-- Register your app at [Phantom Portal](https://portal.phantom.com) to get an `appId`.
+- Register your app at [Phantom Portal](https://phantom.com/portal) to get an `appId`.
 - Test deep linking on a physical device or Expo Dev Client — deep links do not work in Expo Go.

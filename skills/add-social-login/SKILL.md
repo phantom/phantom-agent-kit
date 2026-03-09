@@ -14,7 +14,7 @@ description: Configure Google and Apple social login with Phantom Connect SDK to
 
 ### Step 1: Register at Phantom Portal
 
-1. Go to [Phantom Portal](https://portal.phantom.com).
+1. Go to [Phantom Portal](https://phantom.com/portal).
 2. Create a new app and obtain your `appId`.
 3. Configure your allowed redirect URLs.
 

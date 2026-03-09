@@ -34,7 +34,7 @@ function buildTransferTransaction(
     SystemProgram.transfer({
       fromPubkey,
       toPubkey,
-      lamports: solAmount * LAMPORTS_PER_SOL,
+      lamports: Math.round(solAmount * LAMPORTS_PER_SOL),
     })
   );
   return transaction;
@@ -67,7 +67,7 @@ function SendSol() {
       SystemProgram.transfer({
         fromPubkey,
         toPubkey,
-        lamports: 0.01 * LAMPORTS_PER_SOL,
+        lamports: Math.round(0.01 * LAMPORTS_PER_SOL),
       })
     );
 
@@ -104,7 +104,7 @@ async function sendSol(sdk: BrowserSDK) {
     SystemProgram.transfer({
       fromPubkey,
       toPubkey,
-      lamports: 0.01 * LAMPORTS_PER_SOL,
+      lamports: Math.round(0.01 * LAMPORTS_PER_SOL),
     })
   );
 

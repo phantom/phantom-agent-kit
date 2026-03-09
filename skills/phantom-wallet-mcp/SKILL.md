@@ -19,7 +19,7 @@ Use the `phantom` MCP server to interact with the user's Phantom wallet directly
 
 ## Setup
 
-The `phantom` MCP server requires a `PHANTOM_APP_ID` environment variable from [Phantom Portal](https://portal.phantom.com). On first use, it opens a browser for OAuth authentication via Google or Apple login.
+The `phantom` MCP server requires a `PHANTOM_APP_ID` environment variable from [Phantom Portal](https://phantom.com/portal). On first use, it opens a browser for OAuth authentication via Google or Apple login.
 
 ## Supported Networks
 

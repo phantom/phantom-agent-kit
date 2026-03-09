@@ -91,7 +91,7 @@ function SignInWithSolana() {
     // Construct the SIWS message
     const domain = window.location.host;
     const uri = window.location.origin;
-    const nonce = crypto.randomUUID(); // Or fetch from your backend
+    const nonce = await fetch("/api/auth/nonce").then((r) => r.text()); // Must be server-issued
     const issuedAt = new Date().toISOString();
 
     const message = [
@@ -145,5 +145,5 @@ function SignInWithSolana() {
 
 - Solana `signMessage` expects a `Uint8Array` — use `new TextEncoder().encode(...)` to convert strings.
 - EVM `signPersonalMessage` accepts a plain string.
-- For SIWS, always generate a unique nonce per sign-in attempt to prevent replay attacks.
+- For SIWS, the nonce **must** be issued by your backend, stored server-side, and validated as single-use on verification. A client-generated nonce provides no replay protection.
 - Always wrap signing calls in try-catch to handle user rejections.

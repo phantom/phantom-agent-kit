@@ -30,4 +30,4 @@ alwaysApply: true
 
 ## App Registration
 
-- Always register your app in [Phantom Portal](https://portal.phantom.com) and use a real `appId`. Social login and embedded wallet features require a valid `appId`.
+- Always register your app in [Phantom Portal](https://phantom.com/portal) and use a real `appId`. Social login and embedded wallet features require a valid `appId`.

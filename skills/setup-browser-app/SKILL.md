@@ -109,4 +109,4 @@ function getAccounts() {
 - Import `AddressType` from `@phantom/browser-sdk`, not from other packages.
 - Always use `signAndSendTransaction` — `signTransaction` is NOT supported for embedded wallets.
 - The SDK singleton should be created once and reused across your application.
-- Register your app at [Phantom Portal](https://portal.phantom.com) to get an `appId`.
+- Register your app at [Phantom Portal](https://phantom.com/portal) to get an `appId`.

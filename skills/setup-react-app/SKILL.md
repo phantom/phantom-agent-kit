@@ -41,7 +41,7 @@ function App() {
 ```
 
 **Required config fields:**
-- `appId` — Register at [Phantom Portal](https://portal.phantom.com) to obtain this.
+- `appId` — Register at [Phantom Portal](https://phantom.com/portal) to obtain this.
 - `providers` — Social login providers to enable (e.g. `["google", "apple"]`).
 - `addressTypes` — Blockchain address types to request (e.g. `["solana"]`, `["solana", "ethereum"]`).
 
@@ -130,4 +130,4 @@ function ConnectFlow() {
 
 - Always use `signAndSendTransaction` — `signTransaction` is NOT supported for embedded wallets.
 - Sessions persist for 7 days from last authentication.
-- Register your app at [Phantom Portal](https://portal.phantom.com) to get an `appId`.
+- Register your app at [Phantom Portal](https://phantom.com/portal) to get an `appId`.

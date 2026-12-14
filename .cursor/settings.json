@@ -1,0 +1,7 @@
+{
+  "plugins": {
+    "phantom-agent-kit": {
+      "enabled": true
+    }
+  }
+}

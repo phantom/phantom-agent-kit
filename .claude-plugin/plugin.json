@@ -1,15 +1,22 @@
 {
-  "name": "phantom-connect",
-  "version": "1.1.0",
-  "description": "Give your agent a wallet. Swap, sign, and manage addresses across Phantom's supported chains — and tap into Phantom's docs for context.",
+  "name": "phantom-agent-kit",
+  "version": "1.3.1",
+  "description": "Give your agent a Phantom wallet to view balances, sign transactions and messages, transfer tokens, swap, and trade perpetuals.",
   "author": {
     "name": "Phantom",
     "email": "developers@phantom.com"
   },
-  "homepage": "https://github.com/phantom/phantom-connect-cursor-plugin",
-  "repository": "https://github.com/phantom/phantom-connect-cursor-plugin",
+  "homepage": "https://github.com/phantom/phantom-agent-kit",
+  "repository": "https://github.com/phantom/phantom-agent-kit",
   "license": "MIT",
-  "keywords": ["phantom", "solana", "wallet", "web3", "connect"],
+  "keywords": [
+    "phantom",
+    "solana",
+    "wallet",
+    "web3",
+    "agent",
+    "mcp"
+  ],
   "skills": "./skills/",
   "agents": "./agents/",
   "mcpServers": ".mcp.json"

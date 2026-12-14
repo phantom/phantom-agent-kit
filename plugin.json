@@ -1,0 +1,32 @@
+{
+  "name": "phantom-agent-kit",
+  "displayName": "Phantom",
+  "version": "1.3.1",
+  "description": "Give your agent a Phantom wallet to view balances, sign transactions and messages, transfer tokens, swap, and trade perpetuals.",
+  "author": {
+    "name": "Phantom",
+    "email": "developers@phantom.com"
+  },
+  "homepage": "https://github.com/phantom/phantom-agent-kit",
+  "repository": "https://github.com/phantom/phantom-agent-kit",
+  "license": "MIT",
+  "logo": "assets/avatar.png",
+  "keywords": [
+    "phantom",
+    "solana",
+    "wallet",
+    "web3",
+    "agent",
+    "mcp"
+  ],
+  "tags": [
+    "developer-tools",
+    "web3",
+    "solana",
+    "wallet",
+    "agent"
+  ],
+  "skills": "./skills/",
+  "agents": "./agents/",
+  "mcpServers": ".mcp.json"
+}
